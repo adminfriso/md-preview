@@ -6,6 +6,19 @@ The core renderer/server is **stdlib-only Python** — no pandoc, no
 python-markdown, no pip install needed to read a report. The MCP layer is the
 only dependency and lives in the project venv.
 
+![A rendered document in the light theme](docs/screenshots/document.png)
+
+![Mermaid flowchart, sequence and gantt diagrams in the dark theme](docs/screenshots/mermaid.png)
+
+<details><summary>Folder index</summary>
+
+![The folder index](docs/screenshots/index.png)
+
+</details>
+
+The pages are lorem ipsum samples from [`docs/demo/`](docs/demo/); open them
+yourself with `./md-preview --root docs/demo docs/demo/design-notes.md`.
+
 ## What it does
 
 - Serves any markdown file under its configured **roots** by path in the URL,
