@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>How many tools does the md_preview_mcp server expose?</question>
+    <answer>6</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the default TCP port the md-preview server listens on, and which environment variable overrides it?</question>
+    <answer>7532, MD_PREVIEW_PORT</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which md_preview_mcp tool terminates the background server, and what two hints does its annotation set give about it?</question>
+    <answer>md_preview_stop; destructiveHint true and idempotentHint true</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Calling md_preview_view with a path outside all configured roots returns an error JSON. What key holds the recovery guidance, and what does it say to use to add a root?</question>
+    <answer>hint; MD_PREVIEW_ROOTS / --root</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the maximum value the limit parameter of md_preview_list_docs accepts?</question>
+    <answer>200</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tool returns a field named html_path, and which MCP tool should you NOT use when you only need a file's raw text?</question>
+    <answer>md_preview_export_standalone; md_preview_view</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tool reports the number of indexed docs, and what is that field called in its JSON output?</question>
+    <answer>md_preview_status; docs_indexed</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Where does md_preview_start report the server log is written?</question>
+    <answer>~/.cache/md-preview/server.log</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>With no MD_PREVIEW_ROOTS and no --root, which folder becomes the document root?</question>
+    <answer>the folder above the md-preview project</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>md_preview_view on a file that exists but ends in .txt returns an error. What is the exact error prefix, and what hint follows?</question>
+    <answer>not a markdown file; md-preview renders .md files</answer>
+  </qa_pair>
+</evaluation>
